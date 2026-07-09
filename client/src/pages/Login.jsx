@@ -54,9 +54,10 @@ export default function Login() {
     setError(null);
     setSuccessMsg(null);
 
+    const apiBase = import.meta.env.PROD ? "" : "http://localhost:8000";
     const endpoint = isRegistering
-      ? "http://localhost:8000/api/register"
-      : "http://localhost:8000/api/login";
+      ? `${apiBase}/api/register`
+      : `${apiBase}/api/login`;
 
     try {
       const response = await fetch(endpoint, {

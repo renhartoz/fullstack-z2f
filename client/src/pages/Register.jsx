@@ -37,8 +37,9 @@ export default function Register() {
       return;
     }
 
+    const apiBase = import.meta.env.PROD ? "" : "http://localhost:8000";
     try {
-      const response = await fetch("http://localhost:8000/api/register", {
+      const response = await fetch(`${apiBase}/api/register`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
