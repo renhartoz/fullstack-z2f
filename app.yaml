@@ -1,8 +1,0 @@
-name: first-website
-services:
-  - name: web
-    github:
-      repo: renhartoz/fullstack-z2f
-      branch: main
-      deploy_on_push: true
-    dockerfile_path: Dockerfile
