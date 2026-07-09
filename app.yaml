@@ -1,0 +1,8 @@
+name: first-website
+services:
+  - name: web
+    github:
+      repo: YOUR_REPO_NAME
+      branch: main
+      deploy_on_push: true
+    dockerfile_path: Dockerfile
