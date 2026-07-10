@@ -11,10 +11,7 @@ def hash_password(password:str):
 def verify_password(plain:str, hashed:str):
     return bcrypt.checkpw(plain.encode('utf-8'), hashed.encode('utf-8'))
 
-SECRET_KEY = os.getenv(
-    "SECRET_JWT",
-    os.getenv("SECRET_KEY", "008865dfba4ecf26bdd9c50674b771d472505e85db7ed2fab29dbe887195e8aa")
-)
+SECRET_KEY = os.getenv("SECRET_JWT")
 
 def create_access_token(data:dict):
     to_encode = data.copy()
