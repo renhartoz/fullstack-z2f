@@ -57,9 +57,9 @@ export default function Home() {
                 Your authentication token is securely stored. Navigate to your account or manage products.
               </p>
               <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                <Link to="/about">
-                  <Button variant="outline" className="h-10 px-6 font-medium">
-                    Learn More
+                <Link to="/product">
+                  <Button className="h-10 px-6 font-medium">
+                    View Products Catalog
                   </Button>
                 </Link>
               </div>

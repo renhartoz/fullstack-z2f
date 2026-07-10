@@ -23,7 +23,7 @@ export function Navbar() {
 
   const baseLinks = [
     { name: "Home", path: "/" },
-    { name: "About", path: "/about" },
+    { name: "Product", path: "/product" },
   ]
 
   return (

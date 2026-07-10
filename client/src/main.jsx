@@ -4,7 +4,7 @@ import './index.css'
 
 import App from './App.jsx'
 import Home from './pages/Home'
-import About from './pages/About'
+import Product from './pages/Product'
 import Login from './pages/Login'
 import Register from './pages/Register'
 
@@ -19,7 +19,8 @@ export const routes = [
         element: <App />,
         children: [
           {path: "", element: <Home/>},
-          {path: "about", element: <About/>}
+          {path: "product", element: <Product/>},
+          {path: "about", element: <Product/>}
         ]
     },
     {
